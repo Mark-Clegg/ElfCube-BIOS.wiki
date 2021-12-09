@@ -41,8 +41,3 @@ All BIOS functions are called using SCRT (or 1806 SCAL R6...) via entry vectors 
 Application code should include the BIOS.asm to provide easy reference to the supplied interfaces.
 
 Unless otherwise stated, all registers are preserved except those used to pass parameters to the function.
-
-- [Reset](Reset.md)
-- [Serial](Serial.md)
-- [IDE](IDE.md)
-- [TMS9929A Graphics](TMS9929A.md)
